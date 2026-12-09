@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "a0a69536-849f-4858-8b87-9efffecbeaa7",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day01-qt-concepts-20261208-104700\\candidate.archify.md",
+  "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day01-qt-concepts-20261208-104700\\day01-qt-concepts.html",
+  "specification": {
+    "sha256": "82d541bfc99a31376d9575f43a9387c52b3eca3ee29bd3fe708bdde1fb04e2ff",
+    "bytes": 7227
+  },
+  "artifact": {
+    "sha256": "c0e826d372d6ba794eb356bae584ad7db8cbcec6261f20205e764c79ebb81033",
+    "bytes": 1457366
+  },
+  "explainer": {
+    "preparedSha256": "fdaecc0913e23ec2991e4696c8be77afcbf14976f7efe9fe2000f27d9bfde90a",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "qt-build-run",
+        "inline": true,
+        "sha256": "e2f96363d8ed2aab95d81292aa24d927ee5029c41e4e2597eabdf5f23390502d",
+        "bytes": 1174
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "signal-dispatch",
+        "inline": true,
+        "sha256": "6bb3d4875d91b8694dadd524d512fcbbeae1869ce42009816afa204906768234",
+        "bytes": 1520
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "mv-flow",
+        "inline": true,
+        "sha256": "1752d485ff40aeaa11cd91bb82f709a9cd9222c72409941a628c96b5d4cb7d12",
+        "bytes": 1247
+      }
+    ]
+  }
+}

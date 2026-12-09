@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "52c2c3e3-dd2d-4c1f-abc9-2c17eb2a6e0e",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day01-qt-model-20261208-085200\\candidate.archify.md",
+  "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day01-qt-model-20261208-085200\\day01-qt-model.html",
+  "specification": {
+    "sha256": "432200f9dba29d0207ead85fd3a2df6553ebcbb8b152b7be9d405ff4a0409854",
+    "bytes": 4912
+  },
+  "artifact": {
+    "sha256": "c70d8fd75d93b5ce936ea234dae416dbccc536550e4b80f004dd737d9d16d282",
+    "bytes": 612313
+  },
+  "explainer": {
+    "preparedSha256": "468396d52265bec3beeeea235c2688824c23293f53f5f38b7d594a273ea8a529",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "qt-msg-flow",
+        "inline": true,
+        "sha256": "81a2bd840c71a182e6292d5725ab681709e696260216328d63d35bcee1a4810c",
+        "bytes": 1606
+      }
+    ]
+  }
+}

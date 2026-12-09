@@ -1,0 +1,26 @@
+schema: spec-driven
+
+context: |
+  所有 OpenSpec 产出统一使用简洁中文编写。
+  本项目为期 7 天的 C++ 垂直方向探索周（Qt、ROS 2、FFmpeg、Linux 嵌入式），每日实践预算严格控制在 150 分钟内。
+  优先交付最小可运行闭环 + 至少一个可观察对比实验，禁止过度抽象、堆叠无关框架或扩充范围。
+  冻结旧项目 Netlib 与 Tiny_KV，不对其做功能扩展或强行复用。
+  Day 1 目标环境为 Windows 11 + VS 2022 MSVC 14.44 + CMake + Qt 6.8.3；Day 2-6 目标环境为 WSL2 Ubuntu 26.04 LTS。
+
+rules:
+  proposal:
+    - 保持精简（不超过 350 字），必须写明“非目标（Out of Scope）”
+  specs:
+    - 只写核心可验证行为与实验验收场景，不写冗余样板
+  design:
+    - 聚焦线程模型、对象生命周期、数据流与关键取舍，不写大段代码
+  tasks:
+    - 按分步实验拆解为可在 150 分钟内完成的勾选清单
+
+operations:
+  apply:
+    guidance:
+      - 按任务分步实现并实测验证，每步解释核心机制与现象
+  archive:
+    guidance:
+      - 归档前确认当日实验记录已写入 notes/daily/

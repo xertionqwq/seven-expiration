@@ -1,0 +1,46 @@
+# Build artifacts
+build/
+**/build/
+out/
+install/
+log/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Visual Studio / Qt Creator / IDE
+.vs/
+.vscode/
+*.user
+*.sln
+*.vcxproj*
+*.filters
+*.suo
+*.opensdf
+*.sdf
+*.ipch
+
+# Compiled binaries & debug symbols
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.so
+*.pdb
+*.ilk
+*.dSYM/
+
+# Generated test media & scratch files
+*.mp4
+*.yuv
+*.ppm
+*.png
+*.webm
+.archify/**/review-*/
+.archify/**/visual-check/
