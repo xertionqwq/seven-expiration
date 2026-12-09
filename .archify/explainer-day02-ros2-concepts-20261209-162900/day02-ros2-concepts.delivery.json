@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "819518d5-ad79-4675-b176-f3862c35e597",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day02-ros2-concepts-20261209-162900\\candidate.archify.md",
+  "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day02-ros2-concepts-20261209-162900\\day02-ros2-concepts.html",
+  "specification": {
+    "sha256": "c4ef449a80dbf66f817bc9e6d571cdaa96afd9678d925c4f73d52afeaeb401f5",
+    "bytes": 5843
+  },
+  "artifact": {
+    "sha256": "155d6f8b2be7729605cd5fdbb445acc3faab262d8e9f6634e6d1d82c4cf3ef60",
+    "bytes": 1056226
+  },
+  "explainer": {
+    "preparedSha256": "f4f90462c6728612a6d3da431cf4078bf2216c775e60667234187a071a276ece",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "ros2-layers",
+        "inline": true,
+        "sha256": "32d1c91e105eaecd2ad7a26b77d504ca5ac8446e67cfec5b6c3e287567f01980",
+        "bytes": 1935
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "ros2-build",
+        "inline": true,
+        "sha256": "2417c3838e43dc4fff4c6602b685589bbd206c5e2e95ad276a486e2ac12064cd",
+        "bytes": 1023
+      }
+    ]
+  }
+}
