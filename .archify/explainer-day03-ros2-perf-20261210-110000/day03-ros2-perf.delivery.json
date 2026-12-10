@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "014cbe1d-5f50-46d0-b570-9182fbca0d77",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\candidate.archify.md",
+  "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.html",
+  "specification": {
+    "sha256": "877e14c64c054da86ccbac932a5ee249ddfec9716c3bf8859dcd5ad682ffaa3c",
+    "bytes": 5836
+  },
+  "artifact": {
+    "sha256": "ce975e4938da0cd6391dba6f2f6fccddc2cc4f49a73f047809cfd3eabf34243e",
+    "bytes": 638668
+  },
+  "explainer": {
+    "preparedSha256": "0077d599b8755a2e90d06aaaf974ea5de24ae20ed63849dd4cd7be100fd34c0a",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "perf-pipeline",
+        "inline": true,
+        "sha256": "4e2060230c201e58b2be0e84e0125b3243dc865825d6dfae8768a07e5415edee",
+        "bytes": 1905
+      }
+    ]
+  }
+}

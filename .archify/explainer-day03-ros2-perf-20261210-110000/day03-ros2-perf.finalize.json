@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "startedAt": "2026-12-10T03:00:17.427Z",
+  "specification": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\candidate.archify.md",
+    "sha256": "877e14c64c054da86ccbac932a5ee249ddfec9716c3bf8859dcd5ad682ffaa3c",
+    "bytes": 5836
+  },
+  "artifact": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.html",
+    "sha256": "ce975e4938da0cd6391dba6f2f6fccddc2cc4f49a73f047809cfd3eabf34243e",
+    "bytes": 638668
+  },
+  "stages": {
+    "browser-check": {
+      "status": "not-run",
+      "execution": "not-requested"
+    },
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "D:\\App\\Runtime\\Node.js\\node.exe",
+        "C:\\Users\\xertion\\.gemini\\config\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\candidate.archify.md",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "877e14c64c054da86ccbac932a5ee249ddfec9716c3bf8859dcd5ad682ffaa3c",
+          "bytes": 5836
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 873,
+      "command": [
+        "D:\\App\\Runtime\\Node.js\\node.exe",
+        "C:\\Users\\xertion\\.gemini\\config\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\candidate.archify.md",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "014cbe1d-5f50-46d0-b570-9182fbca0d77",
+        "ok": true,
+        "command": "deliver",
+        "type": "explainer",
+        "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\candidate.archify.md",
+        "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.html",
+        "explainer": {
+          "preparedSha256": "0077d599b8755a2e90d06aaaf974ea5de24ae20ed63849dd4cd7be100fd34c0a",
+          "dependencies": [
+            {
+              "kind": "diagram-spec",
+              "id": "perf-pipeline",
+              "inline": true,
+              "sha256": "4e2060230c201e58b2be0e84e0125b3243dc865825d6dfae8768a07e5415edee",
+              "bytes": 1905
+            }
+          ]
+        },
+        "specification": {
+          "sha256": "877e14c64c054da86ccbac932a5ee249ddfec9716c3bf8859dcd5ad682ffaa3c",
+          "bytes": 5836
+        },
+        "artifact": {
+          "sha256": "ce975e4938da0cd6391dba6f2f6fccddc2cc4f49a73f047809cfd3eabf34243e",
+          "bytes": 638668
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "updateNotice": {
+          "embedded": true,
+          "installedVersion": "3.3.2",
+          "availableVersion": "3.3.5"
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 358,
+      "command": [
+        "D:\\App\\Runtime\\Node.js\\node.exe",
+        "C:\\Users\\xertion\\.gemini\\config\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.html",
+        "family": "explainer",
+        "artifact": {
+          "sha256": "ce975e4938da0cd6391dba6f2f6fccddc2cc4f49a73f047809cfd3eabf34243e",
+          "bytes": 638668
+        },
+        "checks": [
+          {
+            "name": "explainer_structure",
+            "ok": true,
+            "details": [
+              "50 unique DOM IDs"
+            ]
+          },
+          {
+            "name": "explainer_payload_identity",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "explainer_dependencies",
+            "ok": true,
+            "details": [
+              "1 frozen dependencies"
+            ]
+          },
+          {
+            "name": "explainer_native_diagrams",
+            "ok": true,
+            "details": [
+              "perf-pipeline: pass"
+            ]
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "issues": [],
+          "nativeDiagrams": [
+            {
+              "id": "perf-pipeline",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\xertion\\AppData\\Local\\Temp\\archify-explainer-check-twpmdi\\child.html",
+                "artifact": {
+                  "sha256": "15119c34b89504807b7daba3cbec6e4cc7bb6d0e32efee262ce951e862b21ac1",
+                  "bytes": 933545
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 0,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 78.5,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 7.5,
+                    "maxBends": 1,
+                    "routesOverSuggestedBends": 0,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 142,
+                    "minInteriorSegmentPx": null,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [],
+                    "detours": []
+                  },
+                  "leadingSpace": {
+                    "measured": true,
+                    "emptyTopPx": 80,
+                    "emptyTopRatio": 0.203,
+                    "occupiedTop": 80,
+                    "viewBoxTop": 0,
+                    "canvasHeight": 394,
+                    "typicalNodeHeight": 60,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "recognized-declared-wide",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 1040.4255319148936,
+                    "actualBudgetPx": 1040.4255319148936,
+                    "actualReaderWidth": 1070.4255319148936,
+                    "desiredReaderWidth": 1070.4255319148936,
+                    "viewportCap": 1376,
+                    "limit": "source-size",
+                    "requestedTargetPx": 7.5,
+                    "requestedTargetMet": true,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "grp_fast-to-cb_fast-1",
+                      "from": "grp_fast",
+                      "to": "cb_fast"
+                    },
+                    "minimumSourceTextPx": 9.4,
+                    "minimumProjectedTextPx": 7.5,
+                    "semanticTextCount": 13
+                  },
+                  "issues": []
+                }
+              }
+            }
+          ]
+        },
+        "diagnostics": [],
+        "provenance": "current",
+        "deliveryReceiptId": "014cbe1d-5f50-46d0-b570-9182fbca0d77"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.finalize.json",
+    "summaryReceipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day03-ros2-perf-20261210-110000\\day03-ros2-perf.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "finishedAt": "2026-12-10T03:00:19.668Z",
+  "durationMs": 2240,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.5",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.5",
+    "severity": "normal",
+    "summary": "Fixes the macOS Chrome disk leak in visual-check, speeds up Architecture routing ~28%, adds Thai locale, and ships Light-DOM Explainer and layout updates.",
+    "checkedAt": "2026-12-09T08:29:41.500Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.3.2 → 3.3.5. A previous check at 2026-12-09T08:29:41.500Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.5. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:9bd02384334090925b39bd08475b08853969c123bd8d120e85eefcc11c903277"
+  }
+}
