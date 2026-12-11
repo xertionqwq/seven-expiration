@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day04-ffmpeg-20261211-104000\\candidate.archify.md",
+    "sha256": "84eaad1ac0748026172f6fdf9297df4b06161935d0b1599ebca9d6f747ffa8bc",
+    "bytes": 5997
+  },
+  "artifact": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day04-ffmpeg-20261211-104000\\day04-ffmpeg.html",
+    "sha256": "479c7d1f0b5d453301d6a7b5c2d97c1897e3b4834d8d29979c309c0283c863a8",
+    "bytes": 1044401
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day04-ffmpeg-20261211-104000\\day04-ffmpeg.finalize.json",
+    "summaryReceipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day04-ffmpeg-20261211-104000\\day04-ffmpeg.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 4914,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}
