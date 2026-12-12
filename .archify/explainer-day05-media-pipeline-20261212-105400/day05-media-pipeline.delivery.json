@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "9edc0b2a-f45f-454d-abba-2dcc840e02a9",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day05-media-pipeline-20261212-105400\\candidate.archify.md",
+  "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day05-media-pipeline-20261212-105400\\day05-media-pipeline.html",
+  "specification": {
+    "sha256": "fd93d1ca55bcb0074b0b8a6d0907d1581776053b120f7d8bd4940e3ca37020f2",
+    "bytes": 5615
+  },
+  "artifact": {
+    "sha256": "64447b02e6122b9996c3ee090c9df58a22de03768ba296b4f5c6a8a7018fb572",
+    "bytes": 1037775
+  },
+  "explainer": {
+    "preparedSha256": "bd6baffae13b8cdd449045ab41e5712f42718804dae920f4b2f73204197a0a6c",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "media-pipe",
+        "inline": true,
+        "sha256": "3aa56e475a6abb95b11d657dacf291cf85b373706251f24a0046cdff084d372f",
+        "bytes": 1798
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "shutdown-seq",
+        "inline": true,
+        "sha256": "00c462eacf5246a4f15161c86b99676c628b46be3c4c839e1b498adeb1bbcaa8",
+        "bytes": 1247
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day05-media-pipeline-20261212-105400\\candidate.archify.md",
+    "sha256": "fd93d1ca55bcb0074b0b8a6d0907d1581776053b120f7d8bd4940e3ca37020f2",
+    "bytes": 5615
+  },
+  "artifact": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day05-media-pipeline-20261212-105400\\day05-media-pipeline.html",
+    "sha256": "64447b02e6122b9996c3ee090c9df58a22de03768ba296b4f5c6a8a7018fb572",
+    "bytes": 1037775
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day05-media-pipeline-20261212-105400\\day05-media-pipeline.finalize.json",
+    "summaryReceipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day05-media-pipeline-20261212-105400\\day05-media-pipeline.finalize-summary.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.5",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.5",
+    "severity": "normal",
+    "summary": "Fixes the macOS Chrome disk leak in visual-check, speeds up Architecture routing ~28%, adds Thai locale, and ships Light-DOM Explainer and layout updates.",
+    "checkedAt": "2026-12-11T02:40:01.856Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.3.2 → 3.3.5. A previous check at 2026-12-11T02:40:01.856Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.5. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:9bd02384334090925b39bd08475b08853969c123bd8d120e85eefcc11c903277"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2490,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}
