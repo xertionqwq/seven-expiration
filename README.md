@@ -9,20 +9,30 @@
 3. **音视频（FFmpeg）**：解封装、解码与多线程媒体处理流水线
 4. **Linux 嵌入式应用层**：PTY 虚拟串口、设备管理服务与交叉编译体验
 
-## 目录规划（按天逐步创建，不提前生成代码）
+## 探索周成果与最终决策（已收官）
+
+- **最终确认主线**：**路线 A —— Linux 嵌入式应用层（端侧 C++ 系统软件，主投保底） + ROS 2 通信中间件（高价值差异化亮点）**；保留 Linux C++ 系统编程长期底座，Qt 定位为按需辅助展示能力，Agent 工程（MCP / Harness / Evals）作为横向融合能力。
+- **核心汇总文档**：
+  - [PROGRESS.md](PROGRESS.md)：7 天全部交付物与进度总览
+  - [notes/technology-map.md](notes/technology-map.md)：7 天技术广度知识地图（Qt / ROS 2 / FFmpeg & RTC / Embedded Linux / Agent 融合）
+  - [notes/job-research.md](notes/job-research.md)：28 家真实代表企业校招/实习岗位调研
+  - [notes/direction-comparison.md](notes/direction-comparison.md)：四方向综合对比与 5 维加权评分（硬约束单列）
+  - [notes/final-review.md](notes/final-review.md)：探索周复盘与面向 2027.03 暑期实习的 3 个月行动计划
+
+## 目录结构（7 天全部落地）
 
 ```text
 .
 ├── README.md
 ├── PLAN.md
 ├── PROGRESS.md
-├── day01-qt/                  # Day 1 实践（待创建）
-├── day02-ros2-basics/         # Day 2 实践（待创建）
-├── day03-ros2-performance/    # Day 3 实践（待创建）
-├── day04-ffmpeg/              # Day 4 实践（待创建）
-├── day05-media-pipeline/      # Day 5 实践（待创建）
-├── day06-embedded-linux/      # Day 6 实践（待创建）
-├── day07-extra-experiment/    # Day 7 补充实验（待创建）
+├── day01-qt/                  # Day 1：Qt 6 异步任务与 Model/View 批量刷新对比
+├── day02-ros2-basics/         # Day 2：ROS 2 多节点传感器通信与 WSL2 Fast DDS 排障
+├── day03-ros2-performance/    # Day 3：ROS 2 QoS 积压泄洪与多回调组并行隔离实验
+├── day04-ffmpeg/              # Day 4：FFmpeg 8.0.1 RAII 解封装解码与 B 帧 Drain 实验
+├── day05-media-pipeline/      # Day 5：三级多线程媒体流水线、有界背压与异常逆向传播
+├── day06-embedded-linux/      # Day 6：PTY/双 CH340G 真串口 epoll 服务 + UDS + ARM64 QEMU
+├── day07-extra-experiment/    # Day 7：ROS 2 进程内零拷贝（145×）与 tc netem 弱网 HoL 实验
 └── notes/
     ├── daily/                 # day01.md ~ day07.md
     ├── technology-map.md

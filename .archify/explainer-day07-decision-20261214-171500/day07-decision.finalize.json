@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "startedAt": "2026-12-14T09:15:06.466Z",
+  "specification": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\candidate.archify.md",
+    "sha256": "f47c3204a9010061bdc1be63916cfeb3abeb8ac94aaf39966a33599e6a2808eb",
+    "bytes": 5795
+  },
+  "artifact": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.html",
+    "sha256": "01477b3f6d9df4f567f465e32b7f247246dfac207503559e19db746d53ed6f2e",
+    "bytes": 648866
+  },
+  "stages": {
+    "browser-check": {
+      "status": "not-run",
+      "execution": "not-requested"
+    },
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "D:\\App\\Runtime\\Node.js\\node.exe",
+        "C:\\Users\\xertion\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\candidate.archify.md",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "f47c3204a9010061bdc1be63916cfeb3abeb8ac94aaf39966a33599e6a2808eb",
+          "bytes": 5795
+        },
+        "validation": {
+          "checksPassed": 5,
+          "checkCount": 5,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 1255,
+      "command": [
+        "D:\\App\\Runtime\\Node.js\\node.exe",
+        "C:\\Users\\xertion\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\candidate.archify.md",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "838f0950-72f4-42e2-a2a8-9e8bc7e4a7e0",
+        "ok": true,
+        "command": "deliver",
+        "type": "explainer",
+        "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\candidate.archify.md",
+        "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.html",
+        "explainer": {
+          "preparedSha256": "c694e87810131aff4a86cca45fe402ecfa9320b992137d2ee3b43f1d9c677690",
+          "dependencies": [
+            {
+              "kind": "diagram-spec",
+              "id": "route-map",
+              "inline": true,
+              "sha256": "f8fd8913b0819d4d5a6da8736a199093a6aff96e82c6e94d3ddfaa3c4592ff8a",
+              "bytes": 1583
+            }
+          ]
+        },
+        "specification": {
+          "sha256": "f47c3204a9010061bdc1be63916cfeb3abeb8ac94aaf39966a33599e6a2808eb",
+          "bytes": 5795
+        },
+        "artifact": {
+          "sha256": "01477b3f6d9df4f567f465e32b7f247246dfac207503559e19db746d53ed6f2e",
+          "bytes": 648866
+        },
+        "validation": {
+          "checksPassed": 5,
+          "checkCount": 5,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 359,
+      "command": [
+        "D:\\App\\Runtime\\Node.js\\node.exe",
+        "C:\\Users\\xertion\\.agents\\skills\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.html",
+        "family": "explainer",
+        "artifact": {
+          "sha256": "01477b3f6d9df4f567f465e32b7f247246dfac207503559e19db746d53ed6f2e",
+          "bytes": 648866
+        },
+        "checks": [
+          {
+            "name": "explainer_structure",
+            "ok": true,
+            "details": [
+              "48 unique DOM IDs"
+            ]
+          },
+          {
+            "name": "explainer_payload_identity",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "explainer_dependencies",
+            "ok": true,
+            "details": [
+              "1 frozen dependencies"
+            ]
+          },
+          {
+            "name": "explainer_native_diagrams",
+            "ok": true,
+            "details": [
+              "route-map: pass"
+            ]
+          },
+          {
+            "name": "explainer_caption_targets",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "diagnostics": [],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "issues": [],
+          "nativeDiagrams": [
+            {
+              "id": "route-map",
+              "receipt": {
+                "ok": true,
+                "file": "<explainer:route-map>",
+                "artifact": {
+                  "sha256": "99dd50986983362ba0d01109ce49c7aceff9c3c99422ca33d6c733c366ee4b7e",
+                  "bytes": 931397
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 1,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 6,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 9,
+                    "maxBends": 4,
+                    "routesOverSuggestedBends": 1,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 24,
+                    "minInteriorSegmentPx": 80.5,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [
+                      {
+                        "left": {
+                          "id": "base-to-rb-1",
+                          "from": "base",
+                          "to": "rb",
+                          "label": "兴趣驱动冲中间件",
+                          "collectionIndex": 1,
+                          "artifactIndex": 2
+                        },
+                        "right": {
+                          "id": "aux-to-ra-1",
+                          "from": "aux",
+                          "to": "ra",
+                          "label": "诊断界面/MCP工具",
+                          "collectionIndex": 3,
+                          "artifactIndex": 4
+                        },
+                        "point": [
+                          332,
+                          289
+                        ]
+                      }
+                    ],
+                    "detours": [
+                      {
+                        "relationship": {
+                          "id": "base-to-rb-1",
+                          "from": "base",
+                          "to": "rb",
+                          "label": "兴趣驱动冲中间件",
+                          "collectionIndex": 1,
+                          "artifactIndex": 2
+                        },
+                        "bends": 4,
+                        "stretch": 1
+                      }
+                    ]
+                  },
+                  "leadingSpace": {
+                    "measured": true,
+                    "emptyTopPx": 80,
+                    "emptyTopRatio": 0.138,
+                    "occupiedTop": 80,
+                    "viewBoxTop": 0,
+                    "canvasHeight": 580,
+                    "typicalNodeHeight": 60,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": 7.5,
+                    "requestedTargetMet": true,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "aux-to-rb-1",
+                      "from": "aux",
+                      "to": "rb"
+                    },
+                    "minimumSourceTextPx": 9,
+                    "minimumProjectedTextPx": 9,
+                    "semanticTextCount": 10
+                  },
+                  "issues": []
+                }
+              }
+            }
+          ]
+        },
+        "provenance": "current",
+        "deliveryReceiptId": "838f0950-72f4-42e2-a2a8-9e8bc7e4a7e0"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.finalize.json",
+    "summaryReceipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day07-decision-20261214-171500\\day07-decision.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "finishedAt": "2026-12-14T09:15:10.022Z",
+  "durationMs": 3555,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.5",
+    "availableVersion": "3.3.5",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-14T09:14:48.330Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}
