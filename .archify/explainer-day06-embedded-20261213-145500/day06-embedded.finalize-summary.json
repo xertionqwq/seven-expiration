@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day06-embedded-20261213-145500\\candidate.archify.md",
+    "sha256": "b3fb12c3b13506432d4396602a44e54a2407666efec324184a75496ad3c035c5",
+    "bytes": 5791
+  },
+  "artifact": {
+    "path": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day06-embedded-20261213-145500\\day06-embedded.html",
+    "sha256": "3ef06df191ea392d4c917a4b6db0a100299e932f567e679e49e92d5f482a46b8",
+    "bytes": 653682
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day06-embedded-20261213-145500\\day06-embedded.finalize.json",
+    "summaryReceipt": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day06-embedded-20261213-145500\\day06-embedded.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2935,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

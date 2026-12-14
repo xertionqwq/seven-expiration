@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "d40ebf86-4746-4802-bb19-5295ce10d671",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day06-embedded-20261213-145500\\candidate.archify.md",
+  "output": "C:\\Users\\xertion\\Desktop\\expiration\\.archify\\explainer-day06-embedded-20261213-145500\\day06-embedded.html",
+  "specification": {
+    "sha256": "b3fb12c3b13506432d4396602a44e54a2407666efec324184a75496ad3c035c5",
+    "bytes": 5791
+  },
+  "artifact": {
+    "sha256": "3ef06df191ea392d4c917a4b6db0a100299e932f567e679e49e92d5f482a46b8",
+    "bytes": 653682
+  },
+  "explainer": {
+    "preparedSha256": "023e393eda8593644f62e9390346541066fc7dae54e5588e0f42d67e3beb874a",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "embedded-arch",
+        "inline": true,
+        "sha256": "630df07104f8f84037426e0ae32c0773fc355c3d2431ca6fdbf307ffbf54bea2",
+        "bytes": 1646
+      }
+    ]
+  }
+}
